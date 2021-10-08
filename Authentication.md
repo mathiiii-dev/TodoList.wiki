@@ -124,8 +124,7 @@ class SecurityController extends AbstractController
  }
 ```
 
-Then we will check the user information with the login_check route. The firewall will intercept any requests to this URL and process the submitted login credentials
-The user can log out by accessing the route logout.
+Then we will check the user information with the check_path route. The firewall will intercept any requests to this URL and process the submitted login credentials.
 
 ```yaml
 # config/packages/security.yaml
